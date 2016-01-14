@@ -9,3 +9,5 @@ Welcome to the NeighborhoodToolShed wiki!
 * Aaron Sheffield
 * Aaron Monson
 * Garrett Cox
+
+Group meeting: Monday 10AM, 1141 JFSB
