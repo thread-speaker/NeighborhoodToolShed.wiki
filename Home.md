@@ -1,7 +1,7 @@
 Welcome to the NeighborhoodToolShed wiki!
 
 * Daniel Ribble
-* Joshua Katuka      jkkatuka@gmail.com    801-362-1164
+* Joshua Katuka      \tjkkatuka@gmail.com    \t801-362-1164
 * Clint Day
 * Dane Bartholomew
 * Curt Merrell
