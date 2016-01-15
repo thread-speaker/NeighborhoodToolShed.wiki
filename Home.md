@@ -1,6 +1,6 @@
 Welcome to the NeighborhoodToolShed wiki!
 
-* Daniel Ribble
+* Daniel Ribble   >   lykkelige.bukser@gmail.com  >  805-377-9161
 * Joshua Katuka   >   jkkatuka@gmail.com  >  801-362-1164
 * Clint Day
 * Dane Bartholomew
