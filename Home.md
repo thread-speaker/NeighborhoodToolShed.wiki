@@ -6,7 +6,7 @@ Welcome to the NeighborhoodToolShed wiki!
 * Dane Bartholomew
 * Curt Merrell
 * Paul Cloward
-* Aaron Sheffield
+* Aaron Sheffield > platinum.pirate.platypus@gmail.com > 801-636-1446
 * Aaron Monson
 * Garrett Cox
 
