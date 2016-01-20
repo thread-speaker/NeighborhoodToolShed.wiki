@@ -2,16 +2,16 @@ Here are our Project Deliverables:
 
 1. [Team Members]  (https://github.com/thread-speaker/NeighborhoodToolShed/wiki/Team-Members)
 
-2. Organization Chart
+2. [Organization Chart]  (https://github.com/thread-speaker/NeighborhoodToolShed/wiki/Organization-Chart)
 
-3. Requirements Document
+3. [Requirements Document]  ()
 
-4. Pert & Gantt Charts
+4. [Pert & Gantt Charts]  ()
 
-5. Design Document
+5. [Design Document]  ()
 
-6. Test Plan and Specification
+6. [Test Plan and Specification]  ()
 
-7. Code Review Performed
+7. [Code Review Performed]  ()
 
-8. Video Report of Project
+8. [Video Report of Project]  ()
