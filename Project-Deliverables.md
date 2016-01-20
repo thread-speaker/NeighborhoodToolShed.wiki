@@ -1,6 +1,6 @@
 Here are our Project Deliverables:
 
-1. Team Members
+1. [Team Members]  (https://github.com/thread-speaker/NeighborhoodToolShed/wiki/Team-Members)
 
 2. Organization Chart
 
