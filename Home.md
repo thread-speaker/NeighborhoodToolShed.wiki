@@ -7,7 +7,7 @@ Welcome to the NeighborhoodToolShed wiki!
 * Curt Merrell  >  Curtis.merrell@gmail.com > 801-717-5897
 * Paul Cloward
 * Aaron Sheffield > platinum.pirate.platypus@gmail.com > 801-636-1446
-* Aaron Monson  >  Aaron@lmonson.com
+* Aaron Monson  >  Aaron@Lmonson.com > 801-368-5082
 * Garrett Cox
 
 Group meeting: Monday 10AM, 1141 JFSB
