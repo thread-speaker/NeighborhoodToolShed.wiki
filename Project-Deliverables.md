@@ -12,6 +12,6 @@ Here are our Project Deliverables:
 
 6. [Test Plan and Specification]  (https://github.com/thread-speaker/NeighborhoodToolShed/wiki/Test-Plan-and-Specification)
 
-7. [Code Review Performed]  ()
+7. [Code Review Performed]  (https://github.com/thread-speaker/NeighborhoodToolShed/wiki/Code-Review-Performed)
 
 8. [Video Report of Project]  ()
