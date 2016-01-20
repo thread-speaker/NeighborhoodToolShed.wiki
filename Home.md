@@ -1,4 +1,4 @@
-Project Deliverables [https://github.com/thread-speaker/NeighborhoodToolShed/wiki/Project-Deliverables]
+Project Deliverables <https://github.com/thread-speaker/NeighborhoodToolShed/wiki/Project-Deliverables>
 
 Welcome to the NeighborhoodToolShed wiki!
 
