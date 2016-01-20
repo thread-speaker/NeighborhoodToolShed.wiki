@@ -14,4 +14,4 @@ Here are our Project Deliverables:
 
 7. [Code Review Performed]  (https://github.com/thread-speaker/NeighborhoodToolShed/wiki/Code-Review-Performed)
 
-8. [Video Report of Project]  ()
+8. [Video Report of Project]  (https://github.com/thread-speaker/NeighborhoodToolShed/wiki/Video-Report-of-Project)
