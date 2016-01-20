@@ -6,7 +6,7 @@ Here are our Project Deliverables:
 
 3. [Requirements Document]  (https://github.com/thread-speaker/NeighborhoodToolShed/wiki/Requirements-Document)
 
-4. [Pert & Gantt Charts]  ()
+4. [Pert & Gantt Charts]  (https://github.com/thread-speaker/NeighborhoodToolShed/wiki/Pert-&-Gantt-Chart)
 
 5. [Design Document]  ()
 
