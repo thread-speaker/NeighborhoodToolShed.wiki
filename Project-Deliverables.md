@@ -10,7 +10,7 @@ Here are our Project Deliverables:
 
 5. [Design Document]  (https://github.com/thread-speaker/NeighborhoodToolShed/wiki/Design-Document)
 
-6. [Test Plan and Specification]  ()
+6. [Test Plan and Specification]  (https://github.com/thread-speaker/NeighborhoodToolShed/wiki/Test-Plan-and-Specification)
 
 7. [Code Review Performed]  ()
 
