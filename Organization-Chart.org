@@ -1,1 +1,61 @@
-The Organization Chart will go here.
+* Organization Chart
+
+** Managers
+Description - First and foremost, directing the the team in a manner that allows each member to learn as much as possible from this class.
+Make sure the real team project is each team member's education.
+Ensure each team member is provided an environment to work and learn in.
+Monitor proper work pace to ensure it matches established goals, both personal educational and team project goals.
+Help each sub-team to operate well within itself as well as with other sub-teams
+Care for team relationships and work dynamics
+Responsible for overall design of project
+
+
+*Daniel Ribble:*
+Responsibilities - Team Management - Responsible for overall success of the team, resulting in the success of the product. Provide an environment for each team member to learn in a way that will benefit the product as well. Take care that the team is organized and functioning properly. Lead design and purpose of project, as well as guide its development.
+
+*Garrett Cox:*
+Responsibilities - Product Management - Providing clear documentation for what needs to be done. Ensuring that communication between teams is clear and efficient. Making sure that architecture of database complies with front end designs.
+
+
+
+** Front End
+Description - Responsible for the general page + folder structure of the app’s front end. 
+AngularJS framework with RESTful calls to the nodeJS backend
+Component based utilization of Angular tools with robust databinding from the database
+Page routing and navigation structure through angular-route
+Clean, easily navigable page structures for attractive pages and an intuitive user-experience
+Predicting and preventing user mistakes in our pages
+Bootstrap css research and utilization for responsive design
+Other research necessary for responsive design across both mobile/desktop experience
+Prototyping page layouts with or without working backend structures
+This may involve prototyping the backend JSON data objects before our back-end team has databases up and query’able
+If needed, build front end UI allows back-end developers to easily populate and test their data structures.
+
+*Curt Merrell:*
+Responsibilities -  Front end team lead. Build out the skeleton of the app and determine order of front-end feature implementation to minimize bottlenecks caused by feature dependencies. Build and test ui-components. Develop an attractive UI-design/theme.
+
+*Paul Cloward:*
+Responsibilities -  Build and test ui-components. Assist in developing an attractive UI-design/theme.
+
+** Server/Back End
+Description - Develop and maintain server-side application logic on Node.js runtime environment.
+
+*Dane Bartholomew:*
+Responsibilities - Define a server application structure. Assist in building components and specifying module dependencies. Create functional tests.
+
+*Aaron Monson:*
+Responsibilities - Create and manage API’s for the server, including the creation of unit tests.
+
+** Database
+Description - Using Firebase, manage all data for the app such as user profile info (tools, groups, etc) requests, and what kind of tools are available.
+
+*Clint Day:*
+Responsibilities - Go to guy for database standards questions.  I will be overlooking the entire database part of the app and will be working with Aaron and Josh.  
+
+*Aaron Sheffield:*
+Responsibilities - Create, edit and proof technical documents.
+Understand firebase and how to connect it to the front end and back end.
+Communicate with Clint and Josh.
+
+*Joshua Katuka:*
+Responsibilities - Learn firebase from the website and implement the basic structure given there.  Alter the functions and helper functions to do what our app requires.  Work closely with Aaron and Clint, so as to accomplish a successful connection with the front-end so that it works smoothly, fast and in a reliable way.  
