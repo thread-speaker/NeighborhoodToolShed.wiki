@@ -9,19 +9,3 @@ Traceability
 They also strongly suggested listening to the Requirements podcasts and following some of the guidelines in that lecture.
 
 One idea: We can put these requirements in a markdown file in a git repository.
-
-## Overall Goal/purpose
-Organize community/private projects  
-
-Helping people collaborate (who otherwise wouldn’t)  
-
-Putting all that useful information in one place
-
-### Minimum Viable Product
-### * Integrated Sign in
-* Facebook, Google, Twitter, etc.  
-
-* Profile
-* * Auto-fill from integrated sign in
-* * option to fill out extra info
-
