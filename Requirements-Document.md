@@ -11,8 +11,6 @@ They also strongly suggested listening to the Requirements podcasts and followin
 One idea: We can put these requirements in a markdown file in a git repository.
 
 ## Overall Goal/purpose
-***
-
-Organize community/private projects
-Helping people collaborate (who otherwise wouldn’t)
-Putting all that useful information in one place
+*Organize community/private projects
+*Helping people collaborate (who otherwise wouldn’t)
+*Putting all that useful information in one place
