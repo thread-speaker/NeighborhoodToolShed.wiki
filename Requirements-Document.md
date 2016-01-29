@@ -18,8 +18,9 @@ Helping people collaborate (who otherwise wouldn’t)
 Putting all that useful information in one place
 
 ### Minimum Viable Product
-* Integrated Sign in
-* * Facebook, Google, Twitter, etc.
+### * Integrated Sign in
+* Facebook, Google, Twitter, etc.  
+
 * Profile
 * * Auto-fill from integrated sign in
 * * option to fill out extra info
