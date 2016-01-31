@@ -1,5 +1,8 @@
 * Organization Chart
 
+[[http://i.imgur.com/ujy6qVx.png]]
+
+
 ** Managers
 Description - First and foremost, directing the the team in a manner that allows each member to learn as much as possible from this class.
 Make sure the real team project is each team member's education.
