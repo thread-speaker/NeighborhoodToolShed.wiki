@@ -1,21 +1,22 @@
-* Organization Chart
+* Neighborhood Tool Shed Organization Chart
 
 [[http://i.imgur.com/ujy6qVx.png]]
 
 
 ** Managers
 Description - First and foremost, directing the the team in a manner that allows each member to learn as much as possible from this class.
-Make sure the real team project is each team member's education.
-Ensure each team member is provided an environment to work and learn in.
-Monitor proper work pace to ensure it matches established goals, both personal educational and team project goals.
-Help each sub-team to operate well within itself as well as with other sub-teams
-Care for team relationships and work dynamics
-Responsible for overall design of project
++ Make sure product is finished while optimizing each team member's education.
++ Ensure each team member is provided an environment to work and learn in.
++ Monitor proper work pace to ensure it matches established goals, both personal educational and team project goals.
++ Help each sub-team to operate well within itself as well as with other sub-teams
++ Care for team relationships and work dynamics
++ Responsible for overall design of project
 
 
 *Daniel Ribble:*
 
-Responsibilities - Team Management - Responsible for overall success of the team, resulting in the success of the product. Provide an environment for each team member to learn in a way that will benefit the product as well. Take care that the team is organized and functioning properly. Lead design and purpose of project, as well as guide its development.
+Responsibilities: Team Management
+Responsible for overall success of the team, resulting in the success of the product. Provide an environment for each team member to learn in a way that will benefit the product as well. Take care that the team is organized and functioning properly. Lead design and purpose of project, as well as guide its development.
 
 *Garrett Cox:*
 
@@ -25,18 +26,18 @@ Responsibilities - Product Management - Providing clear documentation for what n
 
 ** Front End
 Description - Responsible for the general page + folder structure of the app’s front end. 
-AngularJS framework with RESTful calls to the nodeJS backend
-Component based utilization of Angular tools with robust databinding from the database
-Page routing and navigation structure through angular-route
-Clean, easily navigable page structures for attractive pages and an intuitive user-experience
-Predicting and preventing user mistakes in our pages
-Bootstrap css research and utilization for responsive design
-Other research necessary for responsive design across both mobile/desktop experience
-Prototyping page layouts with or without working backend structures
-This may involve prototyping the backend JSON data objects before our back-end team has databases up and query’able
-If needed, build front end UI allows back-end developers to easily populate and test their data structures.
++ AngularJS framework with RESTful calls to the nodeJS backend
++ Component based utilization of Angular tools with robust databinding from the database
++ Page routing and navigation structure through angular-route
++ Clean, easily navigable page structures for attractive pages and an intuitive user-experience
++ Predicting and preventing user mistakes in our pages
++ Bootstrap css research and utilization for responsive design
++ Other research necessary for responsive design across both mobile/desktop experience
++ Prototyping page layouts with or without working backend structures
++ This may involve prototyping the backend JSON data objects before our back-end team has databases up and query’able
++ If needed, build front end UI allows back-end developers to easily populate and test their data structures.
 
-*Curt Merrell:*
+* Curt Merrell:*
 
 Responsibilities -  Front end team lead. Build out the skeleton of the app and determine order of front-end feature implementation to minimize bottlenecks caused by feature dependencies. Build and test ui-components. Develop an attractive UI-design/theme.
 
