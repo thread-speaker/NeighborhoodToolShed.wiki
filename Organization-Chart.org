@@ -37,7 +37,7 @@ Description - Responsible for the general page + folder structure of the app’s
 + This may involve prototyping the backend JSON data objects before our back-end team has databases up and query’able
 + If needed, build front end UI allows back-end developers to easily populate and test their data structures.
 
-* Curt Merrell:*
+*Curt Merrell:*
 
 Responsibilities -  Front end team lead. Build out the skeleton of the app and determine order of front-end feature implementation to minimize bottlenecks caused by feature dependencies. Build and test ui-components. Develop an attractive UI-design/theme.
 
