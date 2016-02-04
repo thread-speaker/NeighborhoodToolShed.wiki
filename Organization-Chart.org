@@ -5,7 +5,7 @@
 
 ** Managers
 Description - First and foremost, directing the the team in a manner that allows each member to learn as much as possible from this class.
-+ Make sure product is finished while optimizing each team member's education.
++ Make sure a quality product is produced while optimizing each team member's education quality.
 + Ensure each team member is provided an environment to work and learn in.
 + Monitor proper work pace to ensure it matches established goals, both personal educational and team project goals.
 + Help each sub-team to operate well within itself as well as with other sub-teams
