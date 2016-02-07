@@ -1,7 +1,7 @@
 ##Pert Chart 
 Note: Red path is critical path
 <a href="https://cloud.githubusercontent.com/assets/7663484/12870110/b3d79484-ccf2-11e5-9123-1f02fe7cace0.png">![Pert Chart](https://cloud.githubusercontent.com/assets/7663484/12870110/b3d79484-ccf2-11e5-9123-1f02fe7cace0.png)</a>
-(click to view full-size)
+(click image to view full-size)
 
 ##Gantt Chart
 <a href="https://cloud.githubusercontent.com/assets/7663484/12870183/85b22d36-ccf6-11e5-95cd-fc84de545bfb.png">
