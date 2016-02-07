@@ -7,4 +7,6 @@ Note: Red path is critical path
 PDF Format. Click to download the pdf. <br/>
 [Gantt Chart.pdf](https://github.com/thread-speaker/NeighborhoodToolShed/files/120496/Gantt.Chart.pdf)
 
-##Tasks + Dependencies Spreadsheet
+##Tasks & Dependencies Spreadsheet
+PDF Format. Click to download the pdf. <br/>
+[Task Durations and Dependencies.pdf](https://github.com/thread-speaker/NeighborhoodToolShed/files/120501/Task.Durations.and.Dependencies.pdf)
