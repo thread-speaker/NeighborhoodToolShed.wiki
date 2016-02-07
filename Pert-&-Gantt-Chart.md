@@ -11,5 +11,4 @@ Note: Red path is critical path
 [Or click here to download the pdf version](https://github.com/thread-speaker/NeighborhoodToolShed/files/120496/Gantt.Chart.pdf)
 
 ##Raw Data for Tasks, Durations, and Dependencies
-PDF Format. Click to download the pdf. <br/>
-[Task Durations and Dependencies.pdf](https://github.com/thread-speaker/NeighborhoodToolShed/files/120501/Task.Durations.and.Dependencies.pdf)
+[PDF Format. Click to download the pdf.](https://github.com/thread-speaker/NeighborhoodToolShed/files/120501/Task.Durations.and.Dependencies.pdf)
