@@ -3,5 +3,5 @@
 (click to view full-size)
 
 ##Gantt Chart
-PDF Format. Click to download the pdf.
+PDF Format. Click to download the pdf. <br/>
 [Gantt Chart.pdf](https://github.com/thread-speaker/NeighborhoodToolShed/files/120496/Gantt.Chart.pdf)
