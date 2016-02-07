@@ -4,8 +4,11 @@ Note: Red path is critical path
 (click to view full-size)
 
 ##Gantt Chart
-PDF Format. Click to download the pdf. <br/>
-[Gantt Chart.pdf](https://github.com/thread-speaker/NeighborhoodToolShed/files/120496/Gantt.Chart.pdf)
+<a href="https://cloud.githubusercontent.com/assets/7663484/12870183/85b22d36-ccf6-11e5-95cd-fc84de545bfb.png">
+![gantt chart](https://cloud.githubusercontent.com/assets/7663484/12870183/85b22d36-ccf6-11e5-95cd-fc84de545bfb.png)
+</a>
+(click image to view full-size)
+[Or click here to download the pdf version](https://github.com/thread-speaker/NeighborhoodToolShed/files/120496/Gantt.Chart.pdf)
 
 ##Raw Data for Tasks, Durations, and Dependencies
 PDF Format. Click to download the pdf. <br/>
