@@ -4,7 +4,7 @@ Here are our Project Deliverables:
 
 2. [Organization Chart]  (https://github.com/thread-speaker/NeighborhoodToolShed/wiki/Organization-Chart)
 
-3. [Requirements Document]  (https://drive.google.com/drive/folders/0BzyRuqzEjYAgZWdZRDZHd280VnM)
+3. [Requirements Document]  (https://drive.google.com/file/d/0BzyRuqzEjYAgS2w4cXg5VWtaZjQ/view?usp=sharing)
 
 4. [Pert & Gantt Charts]  (https://github.com/thread-speaker/NeighborhoodToolShed/wiki/Pert-&-Gantt-Chart)
 
