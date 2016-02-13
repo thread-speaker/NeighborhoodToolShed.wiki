@@ -8,7 +8,7 @@ Here are our Project Deliverables:
 
 4. [Pert & Gantt Charts]  (https://github.com/thread-speaker/NeighborhoodToolShed/wiki/Pert-&-Gantt-Chart)
 
-5. [Design Document]  (https://github.com/thread-speaker/NeighborhoodToolShed/wiki/Design-Document)
+5. [Design Document]  (https://drive.google.com/file/d/0BzyRuqzEjYAgX19vTUV0OUhuVUk/view?usp=sharing)
 
 6. [Test Plan and Specification]  (https://github.com/thread-speaker/NeighborhoodToolShed/wiki/Test-Plan-and-Specification)
 
