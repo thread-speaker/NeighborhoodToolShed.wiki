@@ -1,1 +1,1 @@
-![](https://drive.google.com/file/d/0B6eQ66UQrHY5blBjQmNQc0hpUFE/view?usp=sharing)
+![](http://i.imgur.com/Vplu9o1.png)
