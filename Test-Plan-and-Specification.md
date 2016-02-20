@@ -1,1 +1,1 @@
-This one goes here.  
+![](https://drive.google.com/file/d/0B6eQ66UQrHY5blBjQmNQc0hpUFE/view?usp=sharing)
