@@ -1,1 +1,1 @@
-[![Video goes here](http://img.youtube.com/vi/d6ywV8mKXNo/0.jpg)](https://www.youtube.com/watch?v=d6ywV8mKXNo)
+[![Video goes here](http://img.youtube.com/vi/HJ3-J_eUuzs/0.jpg)](https://www.youtube.com/watch?v=HJ3-J_eUuzs)
